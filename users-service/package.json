@@ -1,0 +1,20 @@
+{
+  "name": "users-service",
+  "version": "1.0.0",
+  "description": "Microservice Users - TP Cloud Microservices",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js"
+  },
+  "dependencies": {
+    "body-parser": "...",
+    "cors": "^2.8.5",
+    "express": "...",
+    "express-rate-limit": "^8.2.1",
+    "helmet": "^8.1.0",
+    "pg": "...",
+    "prom-client": "^14.0.0",
+    "redis": "^5.10.0"
+  }
+}
