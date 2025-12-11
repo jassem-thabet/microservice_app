@@ -1,0 +1,15 @@
+# Pour un projet Node.js par exemple
+node_modules/
+.env
+.DS_Store
+dist/
+build/
+
+# Pour Python
+__pycache__/
+*.pyc
+venv/
+
+# Fichiers IDE
+.vscode/
+.idea/
